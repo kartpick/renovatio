@@ -1,6 +1,6 @@
 # Renovatio
 
-A fan remake of **The Settlers II** for modern Windows and Mac.
+A **Settlers II** mod for modern Windows and Mac.
 
 - [Download the latest version](https://github.com/kartpick/renovatio/releases/latest)
 - [Website and wiki](https://settlers.kartpick.eu)
@@ -15,7 +15,7 @@ Renovatio is a non-commercial project and is not affiliated with Ubisoft or Blue
 
 ---
 
-**Renovatio** — фанатская переработка **The Settlers II** для современных Windows и Mac.
+**Renovatio** — мод для **Settlers II** на современных Windows и Mac.
 
 - [Скачать последнюю версию](https://github.com/kartpick/renovatio/releases/latest)
 - [Сайт и вики](https://settlers.kartpick.eu)
