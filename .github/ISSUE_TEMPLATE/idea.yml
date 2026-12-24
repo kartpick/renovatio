@@ -1,0 +1,11 @@
+name: Idea / Идея
+description: What would make the game better / Что сделает игру лучше
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Ваша идея
+      description: What should change and why / Что изменить и зачем
+    validations:
+      required: true

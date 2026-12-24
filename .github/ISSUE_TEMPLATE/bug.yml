@@ -1,0 +1,30 @@
+name: Bug / Ошибка
+description: Something works wrong / Что-то работает не так
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Что случилось?
+      description: What you did, what you expected and what you saw. Screenshots help. / Что вы делали, чего ждали и что увидели. Снимки помогают.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / Версия
+      description: From the name of the downloaded file / Из имени скачанного файла
+      placeholder: "2026-12-24-1227"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System / Система
+      options: [Windows, Mac]
+    validations:
+      required: true
+  - type: input
+    id: map
+    attributes:
+      label: Map or campaign mission / Карта или глава кампании
