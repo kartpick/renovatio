@@ -17,7 +17,7 @@ Renovatio is made out of personal interest, in free time. The most useful help i
 
 ## See also
 
-[Return to the Roots](https://www.siedler25.org/) is another project that carries The Settlers II forward. We are not connected with it, but the people behind it are great: have a look.
+There is another Settlers II project, [Return to the Roots](https://www.siedler25.org/). Have a look, the people behind it are great.
 
 ## License
 
@@ -39,6 +39,6 @@ Renovatio is a non-commercial project and is not affiliated with Ubisoft or [Blu
 
 **Помочь проекту.** Renovatio делается из личного интереса, в свободное время. Полезнее всего играть и [сообщать об ошибках](https://github.com/kartpick/renovatio/issues/new/choose). Хотите участвовать (код, графика, переводы, проверка на своём компьютере) или поддержать проект, напишите мне: Telegram [@kartpick](https://t.me/kartpick) или [контакты на сайте](https://settlers.kartpick.eu/ru/authors/). Поддержать меня можно и на [Ko-fi](https://ko-fi.com/kartpick).
 
-**Посмотрите ещё.** [Return to the Roots](https://www.siedler25.org/) — другой проект, который развивает The Settlers II. Мы с ним не связаны, но ребята классные, загляните к ним.
+Есть и другой проект по Settlers II, [Return to the Roots](https://www.siedler25.org/). Посмотрите, ребята классные.
 
 **Лицензия.** Бесплатно для личного некоммерческого использования, архивы можно передавать без изменений и бесплатно. Полный текст на английском: [LICENSE](LICENSE).
