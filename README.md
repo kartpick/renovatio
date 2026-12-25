@@ -13,7 +13,7 @@ This repository holds finished builds and the issue tracker. The source code is 
 
 ## Help the project
 
-Renovatio is made out of personal interest, in free time. The most useful help is playing it and [reporting what breaks](https://github.com/kartpick/renovatio/issues/new/choose). If you want to contribute (code, graphics, translations, testing on your computer) or support the project, write to me: Telegram [@kartpick](https://t.me/kartpick) or [the contacts on the website](https://settlers.kartpick.eu/en/authors/).
+Renovatio is made out of personal interest, in free time. The most useful help is playing it and [reporting what breaks](https://github.com/kartpick/renovatio/issues/new/choose). If you want to contribute (code, graphics, translations, testing on your computer) or support the project, write to me: Telegram [@kartpick](https://t.me/kartpick) or [the contacts on the website](https://settlers.kartpick.eu/en/authors/). You can also support me on [Ko-fi](https://ko-fi.com/kartpick).
 
 ## License
 
@@ -33,6 +33,6 @@ Renovatio is a non-commercial project and is not affiliated with Ubisoft or [Blu
 
 Код пока закрыт, потому что игра ещё доделывается и оптимизируется; рано или поздно проект станет открытым.
 
-**Помочь проекту.** Renovatio делается из личного интереса, в свободное время. Полезнее всего играть и [сообщать об ошибках](https://github.com/kartpick/renovatio/issues/new/choose). Хотите участвовать (код, графика, переводы, проверка на своём компьютере) или поддержать проект, напишите мне: Telegram [@kartpick](https://t.me/kartpick) или [контакты на сайте](https://settlers.kartpick.eu/ru/authors/).
+**Помочь проекту.** Renovatio делается из личного интереса, в свободное время. Полезнее всего играть и [сообщать об ошибках](https://github.com/kartpick/renovatio/issues/new/choose). Хотите участвовать (код, графика, переводы, проверка на своём компьютере) или поддержать проект, напишите мне: Telegram [@kartpick](https://t.me/kartpick) или [контакты на сайте](https://settlers.kartpick.eu/ru/authors/). Поддержать меня можно и на [Ko-fi](https://ko-fi.com/kartpick).
 
 **Лицензия.** Бесплатно для личного некоммерческого использования, архивы можно передавать без изменений и бесплатно. Полный текст на английском: [LICENSE](LICENSE).
