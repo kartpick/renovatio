@@ -15,6 +15,10 @@ This repository holds finished builds and the issue tracker. The source code is 
 
 Renovatio is made out of personal interest, in free time. The most useful help is playing it and [reporting what breaks](https://github.com/kartpick/renovatio/issues/new/choose). If you want to contribute (code, graphics, translations, testing on your computer) or support the project, write to me: Telegram [@kartpick](https://t.me/kartpick) or [the contacts on the website](https://settlers.kartpick.eu/en/authors/). You can also support me on [Ko-fi](https://ko-fi.com/kartpick).
 
+## See also
+
+[Return to the Roots](https://www.siedler25.org/) is another project that carries The Settlers II forward. We are not connected with it, but the people behind it are great: have a look.
+
 ## License
 
 Free for personal, non-commercial use; you may share the archives unchanged and for free. Full text: [LICENSE](LICENSE).
@@ -34,5 +38,7 @@ Renovatio is a non-commercial project and is not affiliated with Ubisoft or [Blu
 Код пока закрыт, потому что игра ещё доделывается и оптимизируется; рано или поздно проект станет открытым.
 
 **Помочь проекту.** Renovatio делается из личного интереса, в свободное время. Полезнее всего играть и [сообщать об ошибках](https://github.com/kartpick/renovatio/issues/new/choose). Хотите участвовать (код, графика, переводы, проверка на своём компьютере) или поддержать проект, напишите мне: Telegram [@kartpick](https://t.me/kartpick) или [контакты на сайте](https://settlers.kartpick.eu/ru/authors/). Поддержать меня можно и на [Ko-fi](https://ko-fi.com/kartpick).
+
+**Посмотрите ещё.** [Return to the Roots](https://www.siedler25.org/) — другой проект, который развивает The Settlers II. Мы с ним не связаны, но ребята классные, загляните к ним.
 
 **Лицензия.** Бесплатно для личного некоммерческого использования, архивы можно передавать без изменений и бесплатно. Полный текст на английском: [LICENSE](LICENSE).
