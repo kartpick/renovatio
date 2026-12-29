@@ -1,0 +1,24 @@
+name: Mod / Мод
+description: Add a mod to the list in the game, or a new version of it / Добавить мод в список внутри игры или его новую версию
+title: "Mod: "
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Address of the zip file / Адрес файла zip
+      description: A file in a release of your repository on GitHub / Файл в выпуске вашего репозитория на GitHub
+      placeholder: "https://github.com/you/your-mod/releases/download/1.0.0/your-mod.zip"
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What does the mod do? / Что делает мод?
+      description: The list shows the name, author and description from mod.toml. Write here what else is worth knowing. / Имя, автор и описание в список берутся из mod.toml. Здесь напишите, что ещё стоит знать.
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Rights / Права
+      options:
+        - label: I made this mod or may share it, and it has no files of the original game / Мод мой или мне разрешили его раздавать, и файлов оригинальной игры в нём нет
+          required: true
